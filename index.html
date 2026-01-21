@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <style>
+      .calculator {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        max-width: 250px;
+        margin: auto;
+      }
+      #display {
+        width: 100%;
+        padding: 20px;
+        font-size: 32px;
+        text-align: right;
+        border: 2px solid #333;
+        border-radius: 8px;
+      }
+      .buttons {
+        display: grid;
+        grid-template-columns: repeat(3, 60px);
+        gap: 10px;
+      }
+      button {
+        padding: 15px;
+        font-size: 18px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+      .operator {
+        background: #2196f3;
+        color: #fff;
+      }
+      .equals {
+        background: #4caf50;
+        color: #fff;
+        grid-column: span 2;
+      }
+      .clear {
+        background: #f44336;
+        color: #fff;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="calculator">
+      <div id="display">0</div>
+      <div class="buttons">
+        <!-- Numbers -->
+        <button id="btn-7">7</button>
+        <button id="btn-8">8</button>
+        <button id="btn-9">9</button>
+        <button id="btn-4">4</button>
+        <button id="btn-5">5</button>
+        <button id="btn-6">6</button>
+        <button id="btn-1">1</button>
+        <button id="btn-2">2</button>
+        <button id="btn-3">3</button>
+        <button id="btn-0">0</button>
+        <button id="btn-decimal">.</button>
+
+        <!-- ... -->
+        <!-- Operators -->
+        <button id="btn-add" class="operator">+</button>
+        <button id="btn-subtract" class="operator">-</button>
+        <button id="btn-multiply" class="operator">×</button>
+        <button id="btn-divide" class="operator">÷</button>
+        <!-- ... -->
+        <!-- Controls -->
+
+        <button id="btn-equals" class="equals">=</button>
+        <button id="btn-clear" class="clear">AC</button>
+      </div>
+      <div class="history">
+        <h3>History</h3>
+        <div id="history-list"></div>
+      </div>
+    </div>
+
+    <script src="summary.js" defer></script>
+  </body>
+</html>
